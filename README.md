@@ -34,5 +34,8 @@ weights are not included. The target is recorded purchase-event count, not
 physical quantity. Supplemental comparisons are post-hoc; the original frozen
 B2B protocol remains unchanged. See the extracted documentation for limitations.
 
-The initial repository is private. Public availability and the manuscript link
-must be confirmed separately. No reuse licence has yet been selected.
+The repository is publicly accessible at
+https://github.com/madankukunuri/b2b-purchase-event-forecasting .
+The included ZIP was prepared before public release; any private-status notes
+inside the archive describe its earlier preparation status.
+No reuse licence has yet been selected.
